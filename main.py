@@ -1,7 +1,7 @@
 """Why Every Variable Is Now data2: writes the one-liner to entry.txt."""
 import os
 
-ENTRY = "I renamed all 4,821 variables to data2 because names were a bottleneck: grep now returns the entire codebase in 0.3 seconds, and honestly, so do I."
+ENTRY = "I renamed all 4,821 variables to data2 because names were a bottleneck: grep now returns the entire codebase in 0.3 seconds, and production's been down 2 hours because nobody can find the bug."
 assert 1 <= len(ENTRY) <= 200  # gate: entry.txt must be 1-200 chars
 
 
